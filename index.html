@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vscode-icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VS Code ASCII Clone</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M23.15 2.587L18.21.21a1.494 1.494 0 0 0-1.705.29L9.46 8.63 4.12 3.128c-.3-.276-.72-.262-1.01.033L.072 5.824a.492.492 0 0 0 0 .706l3.086 3.019-3.086 3.019a.492.492 0 0 0 0 .706l3.037 2.663c.29.295.71.309 1.01.033L9.46 12.37l7.045 8.129a1.492 1.492 0 0 0 1.704.29L23.15 18.413A1.49 1.49 0 0 0 24 17.06V4.939a1.49 1.49 0 0 0-.85-1.352z"/>
+          </svg>
+          <span>Visual Studio Code</span>
+        </div>
+        <nav class="nav">
+          <a href="#" class="nav-link">Docs</a>
+          <a href="#" class="nav-link">Updates</a>
+          <a href="#" class="nav-link">Blog</a>
+          <a href="#" class="nav-link">API</a>
+          <a href="#" class="nav-link">Extensions</a>
+          <a href="#" class="nav-link">FAQ</a>
+        </nav>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="theme-icon" width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+            <path d="M8 1a7 7 0 1 0 0 14A7 7 0 0 0 8 1zm0 13V2a6 6 0 0 1 0 12z"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <canvas id="binaryCanvas" class="binary-canvas"></canvas>
+        <div class="container">
+          <div class="hero-content">
+            <h1 class="hero-title">
+              The open source<br>
+              <span class="gradient-text">AI code editor</span>
+            </h1>
+            <p class="hero-description">
+              Free. Built on open source. Runs everywhere.
+            </p>
+            <div class="hero-actions">
+              <button class="btn btn-primary">Download for macOS</button>
+              <div class="download-options">
+                <a href="#" class="download-link">Web</a>
+                <a href="#" class="download-link">Insiders edition</a>
+                <a href="#" class="download-link">Other platforms</a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-demo">
+            <div class="demo-window">
+              <div class="demo-titlebar">
+                <div class="demo-controls">
+                  <span class="demo-control"></span>
+                  <span class="demo-control"></span>
+                  <span class="demo-control"></span>
+                </div>
+                <div class="demo-title">main.ts - VS Code</div>
+              </div>
+              <div class="demo-content">
+                <pre class="code-preview"><code><span class="token keyword">import</span> <span class="token punctuation">{</span> createApp <span class="token punctuation">}</span> <span class="token keyword">from</span> <span class="token string">'vue'</span>
+<span class="token keyword">import</span> App <span class="token keyword">from</span> <span class="token string">'./App.vue'</span>
+
+<span class="token keyword">const</span> app <span class="token operator">=</span> <span class="token function">createApp</span><span class="token punctuation">(</span>App<span class="token punctuation">)</span>
+
+<span class="token comment">// Mount the app</span>
+app<span class="token punctuation">.</span><span class="token function">mount</span><span class="token punctuation">(</span><span class="token string">'#app'</span><span class="token punctuation">)</span></code></pre>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

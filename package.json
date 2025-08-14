@@ -1,0 +1,23 @@
+{
+  "name": "vscode-ascii-clone",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A VS Code homepage clone with ASCII grid background built for Cloudflare Workers",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && wrangler pages deploy dist",
+    "cf:dev": "wrangler pages dev dist",
+    "cf:login": "wrangler auth login",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": ["vscode", "ascii", "cloudflare", "workers", "vite"],
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250813.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.1.2",
+    "wrangler": "^4.30.0"
+  }
+}
