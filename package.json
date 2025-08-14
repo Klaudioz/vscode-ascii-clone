@@ -3,13 +3,13 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "A VS Code homepage clone with ASCII grid background built for Cloudflare Workers",
+  "description": "A VS Code homepage clone with Matrix-style binary parallax effects built for Cloudflare Workers",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",
     "preview": "vite preview",
-    "deploy": "npm run build && wrangler pages deploy dist",
-    "cf:dev": "wrangler pages dev dist",
+    "deploy": "npm run build && wrangler deploy",
+    "cf:dev": "wrangler dev",
     "cf:login": "wrangler auth login",
     "type-check": "tsc --noEmit"
   },
